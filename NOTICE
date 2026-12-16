@@ -1,0 +1,40 @@
+theory-layer-books: the TheoryLayer library of trusted books, with machine-checked proofs
+Copyright 2026 Anton Mellit
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Everything in this repository is original to it, except the files under src/TheoryLayer/Proofs/Imported/Compact/.
+Those are taken from the compact edition (grh-compact/) of https://github.com/lsernau/grh-lean at commit
+72fead102f663d5c7a407964a13dc0cf9d977207, licensed under the Apache License, Version 2.0. The only change made to them
+is the prefix of their import lines; each file is listed in PROVENANCE.tsv. The notice of that edition follows; the
+file ATTRIBUTION.md it refers to is kept at src/TheoryLayer/Proofs/Imported/Compact/ATTRIBUTION.md.
+
+This product depends on, but does not include, Lean 4 (https://github.com/leanprover/lean4) and Mathlib
+(https://github.com/leanprover-community/mathlib4), both under the Apache License, Version 2.0, and Mathlib's
+dependencies, at the revisions pinned in lake-manifest.json.
+
+---
+NOTICE of the compact edition:
+
+GRH: a Lean 4 proof of the Generalized Riemann Hypothesis for Dirichlet L-functions (compact edition)
+Copyright 2026 Anthropic, PBC
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product is a rewriting of Levent Alpöge's Lean proof (see README.md). src/Statements.lean and the names and
+types of the five theorems in src/Main.lean are taken from that proof unchanged; lakefile.toml is adapted from it.
+
+This product depends on, but does not include, Lean 4 (https://github.com/leanprover/lean4) and Mathlib
+(https://github.com/leanprover-community/mathlib4), both under the Apache License, Version 2.0, and Mathlib's
+dependencies. The build tool fetches Mathlib and its dependencies from their public repositories at the revisions
+pinned in lake-manifest.json: batteries, aesop, Qq, ProofWidgets4, import-graph, LeanSearchClient and plausible
+under the Apache License, Version 2.0, and Cli (leanprover/lean4-cli) under the MIT License (Copyright (c) 2021
+mhuisi).
+
+src/Lib/General/LinearAlgebra/Base.lean restates about twenty lemma statements on matrices from Mathlib
+(copyright the Mathlib authors, Apache License, Version 2.0) for classical decidability.
+
+Some declarations, or parts of their proofs, adapt definitions, statements and proofs from Mathlib, with changes
+(copyright the Mathlib authors, Apache License, Version 2.0).
+See ATTRIBUTION.md.
+

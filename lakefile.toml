@@ -1,0 +1,22 @@
+name = "TheoryLayer"
+srcDir = "src"
+defaultTargets = ["TheoryLayer"]
+moreLeanArgs = ["--tstack=400000"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+pp.unicode.fun = true
+maxHeartbeats = 4000000
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+# The library TheoryLayer: books in src/TheoryLayer/Books, examples in src/TheoryLayer/Examples, untrusted proofs in
+# src/TheoryLayer/Proofs (moved code from other projects under src/TheoryLayer/Proofs/Imported).
+[[lean_lib]]
+name = "TheoryLayer"
+roots = ["TheoryLayer", "TheoryLayer.Drafts", "TheoryLayer.Proofs.Drafts"]
